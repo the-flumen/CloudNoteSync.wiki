@@ -12,7 +12,7 @@ $ git commit -m "Completed : #13 togglebutton" // 13 토글기능 기능을 완�
 * [title] / body
 * issue Card
 
-`
+```
 ### ISSUE
 - Group:  `client`
 - Type: `bug`, `feature`, `delete`
@@ -27,7 +27,7 @@ $ git commit -m "Completed : #13 togglebutton" // 13 토글기능 기능을 완�
 - Group : `server`
 - Sprint: `Sprint__NUMBER__`
 - Urgency: `High`, `Middle`, `Low`
-`
+```
 
 ## 변수 이름 - Camel-case
 * clientLogin
