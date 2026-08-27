@@ -1,5 +1,7 @@
 # Commit message 형식
-`$ git commit -m "Completed : #13 togglebutton" // 13 토글기능 기능을 완료했습니다.`
+```
+$ git commit -m "Completed : #13 togglebutton" // 13 토글기능 기능을 완료했습니다.
+```
 * Completed : #피쳐번호 기능 : 완료
 * Doing : #피쳐번호 기능 : 하는 중(미완료) - 어떤 기능 구현 중
 * Edit 횟수 : #피쳐번호 기능 : 기능 재수정
