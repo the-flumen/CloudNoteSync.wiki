@@ -8,22 +8,31 @@
 1. RESTful API 개발 및 관리
 
 2. **Node.js (Express)**로 CRUD API를 개발하여 사용자, PDF 파일, 필기 데이터를 관리.
+
     2.1 PostgreSQL을 사용하여 데이터베이스 연동 및 데이터 관리.
+
     2.2 실시간 데이터 동기화
 
 3. Socket.IO를 활용하여 여러 기기 간의 실시간 필기 동기화.
+
     3.1 Redis를 사용하여 실시간 데이터 상태 관리 및 캐싱.
+
     3.2 e-Commerce 플랫폼 기능 통합
 
 4. PDF 문서 내에서 관련 도서 추천 및 구매 기능 제공.
+
     4.1 Stripe API를 통해 결제 모듈 연동.
+
     4.2 머신러닝 모델 API 서비스화
 
 5. **Python (Flask/FastAPI)**를 사용하여 이미지 분석 및 추천 기능 API 개발.
+
     5.1 TensorFlow/Keras로 머신러닝 모델 구축 및 AWS SageMaker를 활용한 배포.
+
     5.2 클라우드 기반 배포 및 관리
 
 6. Docker를 사용하여 애플리케이션 컨테이너화.
+
     6.1 AWS EC2 및 S3를 통해 클라우드 배포 및 파일 저장소 관리.
 
 
